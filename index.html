@@ -1,0 +1,459 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#10152B">
+<title>Para Ariana ♡</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Nunito:wght@400;600;700;800&display=swap');
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  color: #fff;
+  font-family: 'Nunito', sans-serif;
+  background:
+    radial-gradient(ellipse at 50% 0%, #30366a 0%, transparent 55%),
+    linear-gradient(160deg,#090e20,#171633,#10172e);
+  overflow-x: hidden;
+}
+
+#stars {
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  overflow: hidden;
+  z-index: 0;
+}
+
+.star {
+  position: absolute;
+  color: #fff;
+  opacity: .7;
+  animation: twinkle 3s infinite alternate;
+}
+
+@keyframes twinkle {
+  from { opacity: .2; transform: scale(.7); }
+  to { opacity: 1; transform: scale(1.2); }
+}
+
+.container {
+  position: relative;
+  z-index: 1;
+  max-width: 650px;
+  margin: auto;
+  padding: 55px 22px;
+  text-align: center;
+}
+
+.moon {
+  font-size: 58px;
+  margin-bottom: 12px;
+  filter: drop-shadow(0 0 20px #c5b4ff);
+}
+
+.small {
+  color: #bcb8e6;
+  letter-spacing: 3px;
+  font-size: 11px;
+}
+
+h1 {
+  font-family: 'Great Vibes', cursive;
+  font-size: clamp(55px,12vw,85px);
+  color: #eee5ff;
+  font-weight: 400;
+  margin: 15px 0;
+  text-shadow: 0 0 25px #a18be8;
+}
+
+.subtitle {
+  color: #d5d0ed;
+  line-height: 1.8;
+  font-size: 15px;
+  max-width: 440px;
+  margin: 15px auto 30px;
+}
+
+button {
+  font-family: inherit;
+  cursor: pointer;
+  border: 1px solid #a99adf;
+  border-radius: 30px;
+  background: linear-gradient(135deg,#8270bc,#514c91);
+  color: white;
+  padding: 13px 24px;
+  font-size: 14px;
+  font-weight: 800;
+  box-shadow: 0 5px 25px #7664ba55;
+  transition: .25s;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 30px #a18be877;
+}
+
+.section {
+  display: none;
+  margin-top: 40px;
+  animation: appear .8s ease;
+}
+
+.section.show { display: block; }
+
+@keyframes appear {
+  from { opacity: 0; transform: translateY(15px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+h2 {
+  font-family: 'Great Vibes', cursive;
+  font-size: 42px;
+  color: #e4d9ff;
+  font-weight: 400;
+}
+
+.card {
+  background: #ffffff0c;
+  border: 1px solid #b6a4df40;
+  border-radius: 20px;
+  padding: 20px;
+  margin: 13px 0;
+  text-align: left;
+  backdrop-filter: blur(8px);
+}
+
+.card p {
+  color: #d7d3e9;
+  line-height: 1.7;
+  font-size: 14px;
+}
+
+.card strong { color: #eee1ff; }
+
+.gift {
+  font-size: 95px;
+  margin: 15px;
+  animation: float 2s infinite ease-in-out;
+}
+
+@keyframes float {
+  0%,100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+.wish {
+  text-align: center;
+  cursor: pointer;
+  transition: .25s;
+}
+
+.wish:hover { background: #ffffff19; }
+
+.wish p { margin: 7px 0 0; }
+
+.final {
+  background: linear-gradient(145deg,#29234d,#1c2142);
+  border: 1px solid #bda9e7;
+  border-radius: 22px;
+  padding: 25px;
+  line-height: 1.9;
+  color: #eee8ff;
+  text-align: left;
+}
+
+.final h2 { text-align: center; }
+
+.heart {
+  text-align: center;
+  color: #f2b6e0;
+  font-size: 26px;
+  margin-top: 18px;
+}
+
+.signature {
+  text-align: center;
+  font-family: 'Great Vibes', cursive;
+  font-size: 32px;
+  color: #e4d9ff;
+  margin-top: 20px;
+}
+
+footer {
+  color: #8e8aa9;
+  font-size: 11px;
+  margin-top: 55px;
+}
+</style>
+</head>
+
+<body>
+
+<div id="stars"></div>
+
+<main class="container">
+
+  <div class="moon">☾</div>
+
+  <div class="small">
+    UNA PEQUEÑA SORPRESA DE FIN DE AÑO
+  </div>
+
+  <h1>Para Ariana</h1>
+
+  <p class="subtitle">
+    Mi amor, mi princesa...<br>
+    Hay algo que preparé especialmente para ti.
+    No es un regalo enorme, pero sí uno hecho con mucho cariño.
+  </p>
+
+  <button onclick="openGift()">
+    Descubrir mi sorpresa ✨
+  </button>
+
+  <section class="section" id="giftSection">
+    <div class="gift">🎁</div>
+
+    <h2>¡Una sorpresa para ti!</h2>
+
+    <p class="subtitle">
+      Antes de comenzar un nuevo año, quería regalarte
+      unas pequeñas palabras y algunos deseos.
+    </p>
+
+    <button onclick="showSection('messages')">
+      Abrir mis mensajitos 💌
+    </button>
+  </section>
+
+  <section class="section" id="messages">
+
+    <h2>Unas cositas para ti ♡</h2>
+
+    <div class="card">
+      <strong>🌷 Algo que quiero agradecerte</strong>
+      <p>
+        Gracias por cada conversación, por los momentos
+        compartidos y por hacer que algunos días sean
+        un poquito más bonitos.
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>🌙 Algo que quiero que recuerdes</strong>
+      <p>
+        Aunque estemos detrás de una pantalla, eso no
+        significa que los momentos bonitos que compartimos
+        no tengan valor.
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>💗 Algo que deseo para nosotros</strong>
+      <p>
+        Que sigamos compartiendo risas, conversaciones
+        y muchos momentos que algún día podamos recordar
+        con una sonrisa.
+      </p>
+    </div>
+
+    <div class="card">
+      <strong>✨ Algo que quiero decirte</strong>
+      <p>
+        Me alegra haberte conocido, mi princesa.
+        Espero que nunca te falten razones para sonreír.
+      </p>
+    </div>
+
+    <button onclick="showSection('wishes')">
+      Ver mis 12 deseos ⭐
+    </button>
+
+  </section>
+
+  <section class="section" id="wishes">
+
+    <h2>12 deseos para ti</h2>
+
+    <p class="subtitle">
+      Un pequeño deseo para cada mes de este nuevo año.
+      Toca cada uno para descubrirlo.
+    </p>
+
+    <div id="wishesList"></div>
+
+    <button onclick="showSection('final')">
+      Tengo algo más que decirte ❤️
+    </button>
+
+  </section>
+
+  <section class="section" id="final">
+
+    <div class="final">
+
+      <h2>Mi querida Ariana...</h2>
+
+      <p>
+        Mi princesa, quizás este no sea el regalo más grande
+        del mundo, pero quería preparar algo diferente para ti
+        antes de terminar este año.
+      </p>
+
+      <p>
+        Quiero agradecerte por cada conversación, cada sonrisa
+        y cada momentito que hemos compartido. Aunque estemos
+        detrás de una pantalla, eso no hace que los momentos
+        bonitos sean menos especiales.
+      </p>
+
+      <p>
+        Espero que este 2027 nos regale muchísimas experiencias
+        bonitas y que sigamos encontrando motivos para
+        sonreír juntos.
+      </p>
+
+      <p>
+        Deseo que cumplas tus metas, que seas muy feliz
+        y que nunca olvides lo especial que eres.
+      </p>
+
+      <p>
+        Feliz Año Nuevo, mi amor. Gracias por ser parte
+        de mi vida. Te mando un abrazo enorme y
+        muchísimos besitos. ❤️
+      </p>
+
+      <div class="heart">♡ ♡ ♡</div>
+
+      <div class="signature">
+        De tu amor, Eliúd ❤️
+      </div>
+
+    </div>
+
+    <p class="subtitle">
+      Que el próximo capítulo nos traiga cosas bonitas. 🌙
+    </p>
+
+  </section>
+
+  <footer>
+    Hecho con cariño especialmente para Ariana · 2027 ✨
+  </footer>
+
+</main>
+
+<script>
+
+// Crear las estrellas del cielo
+for (let i = 0; i < 65; i++) {
+
+  const star = document.createElement('span');
+
+  star.className = 'star';
+  star.textContent = '✦';
+
+  star.style.left = Math.random() * 100 + '%';
+  star.style.top = Math.random() * 100 + '%';
+  star.style.fontSize = (Math.random() * 9 + 4) + 'px';
+  star.style.animationDelay = Math.random() * 3 + 's';
+
+  document.getElementById('stars').appendChild(star);
+}
+
+// Abrir el regalo
+function openGift() {
+
+  document.getElementById('giftSection')
+    .classList.add('show');
+
+  document.getElementById('giftSection')
+    .scrollIntoView({behavior:'smooth'});
+
+}
+
+// Cambiar de sección
+function showSection(id) {
+
+  document.querySelectorAll('.section').forEach(s => {
+    s.classList.remove('show');
+  });
+
+  const section = document.getElementById(id);
+
+  section.classList.add('show');
+
+  section.scrollIntoView({
+    behavior:'smooth',
+    block:'start'
+  });
+
+}
+
+// Los doce deseos
+const wishes = [
+
+  "Que enero comience con nuevas ilusiones y muchas sonrisas.",
+  "Que febrero esté lleno de cariño y momentos especiales.",
+  "Que marzo te traiga nuevas oportunidades.",
+  "Que abril te regale tranquilidad y días bonitos.",
+  "Que mayo esté lleno de motivos para sonreír.",
+  "Que junio te acerque un poquito más a tus sueños.",
+  "Que julio te sorprenda con cosas maravillosas.",
+  "Que agosto esté lleno de aventuras y alegrías.",
+  "Que septiembre te recuerde lo mucho que vales.",
+  "Que octubre venga acompañado de buenas noticias.",
+  "Que noviembre te regale recuerdos inolvidables.",
+  "Que diciembre cierre tu año con mucha felicidad."
+
+];
+
+const months = [
+
+  'Enero','Febrero','Marzo','Abril',
+  'Mayo','Junio','Julio','Agosto',
+  'Septiembre','Octubre','Noviembre','Diciembre'
+
+];
+
+const list = document.getElementById('wishesList');
+
+wishes.forEach((wish, index) => {
+
+  const item = document.createElement('div');
+
+  item.className = 'card wish';
+
+  item.innerHTML = `
+    <strong>⭐ ${index + 1}. ${months[index]}</strong>
+    <p style="display:none">${wish}</p>
+    <small style="color:#a99adf">
+      Toca para descubrir tu deseo ✨
+    </small>
+  `;
+
+  item.onclick = () => {
+
+    const p = item.querySelector('p');
+
+    p.style.display =
+      p.style.display === 'none' ? 'block' : 'none';
+
+  };
+
+  list.appendChild(item);
+
+});
+
+</script>
+
+</body>
+</html>
